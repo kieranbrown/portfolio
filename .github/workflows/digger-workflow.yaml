@@ -22,5 +22,6 @@ jobs:
       issues: write        # required to create drift issues
       pull-requests: write # required to post PR comments
       statuses: write      # required to validate combined PR status
+    cache-mode: none # nothing in it uses the GitHub cache
     with:
       config-file: terraform/digger.yaml
