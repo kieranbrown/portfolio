@@ -1,0 +1,5 @@
+paths:
+  .github/workflows/digger-workflow.yaml:
+    ignore:
+      # The pre-commit hook's actionlint doesn't know this setting yet
+      - unexpected key "cache-mode"
